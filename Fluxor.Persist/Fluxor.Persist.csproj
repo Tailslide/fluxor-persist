@@ -2,8 +2,8 @@
   <PropertyGroup>
     
     <Description>Persists fluxor packages</Description>
-    <Version>3.2.0</Version>
-    <PackageReleaseNotes>Requires .NET 10. Updated Fluxor to 6.11.0.</PackageReleaseNotes>
+    <Version>6.11.0</Version>
+    <PackageReleaseNotes>Requires .NET 10 and Fluxor 6.11.0. The version number now matches the Fluxor version it is built against.</PackageReleaseNotes>
     <Authors>Greg Pringle</Authors>
     <Company>Firelight Software, Inc.</Company>
     <Product />
